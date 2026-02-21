@@ -24,7 +24,9 @@ Plataforma web para la gestión integral de incapacidades laborales en pequeñas
 
 -   🛡️**Gestión de Roles y Permisos:** Define y administra los distintos roles del sistema (por ejemplo: Administrador, Talento Humano, Supervisor). Asigna permisos personalizados a cada rol para garantizar una gestión segura y controlada del acceso.
 
-## 💻 Tecnologías Utilizadas
+## 💻 Arquitectura y Tecnologías Utilizadas
+
+Se ha utilizado la arquitectura MVC (Modelo-Vista-Controlador), la cual separa la lógica de negocio (Modelo), la interfaz de usuario (Vista) y el flujo de control (Controlador) para mejorar mantenibilidad, escalabilidad y pruebas.
 
 -   **Frontend:** HTML5, CSS3, JavaScript, Tailwind CSS y Filament 3.
 -   **Backend:** PHP y Laravel 12.
