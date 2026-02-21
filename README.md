@@ -1,6 +1,6 @@
 # Sistema de Gestión de Incapacidades Laborales
 
-![Imagen de Portada](https://github.com/user-attachments/assets/8e2441bc-b92a-47d1-84ed-cc82f12597fe)
+![Imagen de portada](https://github.com/user-attachments/assets/3dd9583b-fb8b-4ce6-9059-9ec59383b636)
 
 Plataforma web para la gestión integral de incapacidades laborales en pequeñas y medianas empresas, desarrollado como proyecto de grado en la Universidad Nacional Abierta y a Distancia (UNAD). La plataforma permite digitalizar y automatizar los procesos administrativos del área de talento humano relacionados con el registro, seguimiento y control de incapacidades médicas, mejorando la trazabilidad, reduciendo errores manuales y facilitando la toma de decisiones mediante reportes y visualización de datos.
 
